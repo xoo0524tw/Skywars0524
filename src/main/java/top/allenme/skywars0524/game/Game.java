@@ -318,9 +318,6 @@ public class Game {
 
             p.sendMessage("§6§l遊戲開始!");
             p.sendMessage("§a祝你好運!");
-            p.sendMessage("§e你有 3 秒的無敵時間!");
-
-            plugin.getLogger().info("§a玩家 " + p.getName() + " 保護狀態已清除");
         }
 
         new BukkitRunnable() {
@@ -329,8 +326,6 @@ public class Game {
                 for (Player p : players) {
                     if (p.isOnline() && alivePlayers.contains(p)) {
                         plugin.getProtectionManager().setInvincible(p, false);
-                        p.sendMessage("§c無敵時間結束!");
-                        plugin.getLogger().info("§a玩家 " + p.getName() + " 無敵狀態已解除");
                     }
                 }
             }

@@ -97,7 +97,6 @@ public class SwCommand implements CommandExecutor {
         }
 
         plugin.getGameManager().addPlayerToGame(player, game);
-        player.sendMessage("§a已加入競技場: " + arena.getName());
     }
 
     private void handleLeave(Player player) {
