@@ -1,0 +1,13 @@
+name: Skywars0524
+version: 1.0.0
+main: top.allenme.skywars0524.Main
+api-version: 1.8
+author: Allen
+
+commands:
+  sw:
+    description: Skywars main command
+    usage: /sw <join|leave|list|setlobby>
+  arena:
+    description: Arena management command
+    usage: /arena <create|delete|list|setpos|setchest|reload>
